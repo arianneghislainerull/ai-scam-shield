@@ -1,0 +1,48 @@
+{
+  "name": "fraud-detector-poc",
+  "version": "1.0.0",
+  "description": "AI Scam Shield - Transfer Fraud Detection POC using Trigger.dev",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "setup": "npm install && npm --prefix web-ui install",
+    "doctor": "tsx scripts/doctor.ts",
+    "dev": "npx trigger.dev@4.4.6 dev",
+    "api": "tsx api-server.ts",
+    "web": "npm --prefix web-ui run dev -- --host 127.0.0.1",
+    "start": "concurrently --kill-others --names WORKER,API,WEB --prefix-colors magenta,cyan,blue \"npm run dev\" \"npm run api\" \"npm run web\"",
+    "demo": "npm run start",
+    "test:scenarios": "tsx scripts/test-scenarios.ts",
+    "test:single": "tsx scripts/test-single.ts",
+    "build": "tsc && npm --prefix web-ui run build"
+  },
+  "keywords": [
+    "fraud-detection",
+    "ai",
+    "trigger.dev",
+    "scam-prevention"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^2.9.0",
+    "@trigger.dev/sdk": "^4.4.6",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "groq-sdk": "1.2.1",
+    "openai": "^4.67.0",
+    "tesseract.js": "^5.1.1"
+  },
+  "devDependencies": {
+    "@trigger.dev/build": "^4.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.0",
+    "concurrently": "^8.2.2",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.2"
+  }
+}
