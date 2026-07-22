@@ -12,6 +12,15 @@ analyzes scam indicators, and returns an auditable risk assessment with a
 plain-language explanation. It is a proof of concept, not a production fraud
 prevention service.
 
+## Why was this created?
+
+Got really tired of the amount of scam messages I was getting through my phone
+
+## Demo recording
+
+https://github.com/user-attachments/assets/a3525284-2b9b-439f-b43f-8f732ab0d085
+
+
 ## Key Features
 
 - LLM scam decisions and risk scores grounded in extracted evidence and risk
