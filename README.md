@@ -111,6 +111,8 @@ and port conflicts.
 
 ## Security
 
+
+
 - Copy `.env.example` to `.env`; never commit `.env` or real credentials.
 - Keep API keys and Trigger.dev keys in environment variables only.
 - Treat generated Risk Objects as local sensitive data and review them before
