@@ -118,3 +118,4 @@ and port conflicts.
 - Scam classification and risk scoring come from the analysis LLM (or a
   verified-memory decision), while transfer matching uses deterministic
   weighted scoring; neither is an authorization decision.
+  
